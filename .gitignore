@@ -1,0 +1,61 @@
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyc
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# Logs, PID files, and temporary diagnostic output
+logs/
+*.log
+*.pid
+*.tmp
+*.bak
+*diagnostic*
+
+# Backups and archives
+backups/
+*.zip
+*.tar.gz
+
+# Large facial landmark model binary (see docs/MODEL_SETUP.md)
+shape_predictor_68_face_landmarks.dat
+
+# Local environment files and credentials
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*secret*
+
+# Packaging and build artifacts
+build/
+dist/
+develop-eggs/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Testing, coverage, and tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE and OS generated files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
